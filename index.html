@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <title>Document</title>
+</head>
+<style>
+  *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+}
+
+/* FOOTER */
+footer{
+  width: 100%;
+}
+
+/* SOCIAL SECTION */
+.socials{
+  width: 100%;
+  height: 90px;
+  background: #f3f3f3;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+/* ICONS */
+.contact-item{
+  width: 42px;
+  height: 42px;
+
+  border: 2px solid black;
+  border-radius: 50%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+}
+
+/* MAIN CONTAINER */
+.container{
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+
+/* RIGHT SIDE */
+.right{
+  width: 50%;
+  background: #111;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  gap: 20px;
+
+  padding-left: 90px;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* TEXT */
+.right h3{
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+.right p{
+  font-size: 15px;
+  z-index: 2;
+}
+
+/* RED SHAPE */
+.right::after{
+  content: "";
+
+  position: absolute;
+
+  width: 120%;
+  height: 120px;
+
+  background: #8d1111;
+
+  bottom: -45px;
+  left: -30px;
+
+  transform: rotate(-7deg);
+}
+
+/* LEFT SIDE */
+.left{
+  width: 50%;
+}
+
+.left img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+</style>
+<body>
+  <footer>
+    <!--socials-->
+    <div class="socials">
+     <div class="contact-item">
+   <i class="fa-brands fa-twitter"></i>
+ </div>
+
+ <div class="contact-item">
+<i class="fa-brands fa-facebook-f"></i>
+ </div>
+
+ <div class="contact-item">
+<i class="fa-brands fa-tiktok"></i>
+ </div>
+    </div>
+    <div class="container">
+   <!--right-container-->
+    <div class="right">
+     <h3>100-102 BROADWAY <br>SALFORD <br>M50 2UW</h3>
+       <p>0161 661 3947</p>
+ <p>
+   <i class="fa-regular fa-envelope"></i>
+   INFORMATION@UTCMEDIACITYUK.ORG.UK
+ </p>
+    </div>
+
+   <!--left-container-->
+   <div class="left">
+   <img src="./map.jpg" alt="map">
+   </div>
+   </div>
+  </footer>
+</body>
+</html>
